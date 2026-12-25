@@ -28,4 +28,4 @@ Akşam penguenlerin yanına döndüğümde beni insanların kolay kolay göremey
 
 2 gündür penguenlerle takılıyoruz. Bana gövde üstünde kaymayı öğrettiler. İnanılmaz zevkli bir şey. Yarın da Mira'yla buluşacağız. Kente gittiğimizde kanatlarımı örtmemi önerdi. Bu sayede insan dünyanın güvenilmezliğinde korumak zorunda kalacağım tek şeyin yalnızca kadın bedenim olacağını söyledi. Ona hak vermeliyim, bu bile yeterince zorken bir de kanatlarımı nasıl koruyabilirim ki?
 
-http://opinionpickle.com/sanrilar/seyyahin-dogusu/
+https://opinionpickle.com/sanrilar/seyyahin-dogusu/

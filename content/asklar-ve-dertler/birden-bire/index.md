@@ -14,7 +14,7 @@ cover:
   relative: true
 
 ---
-![](http://opinionpickle.com/wp-content/uploads/2019/11/IMG_20191028_152331-1-scaled.jpg)
+![](https://opinionpickle.com/wp-content/uploads/2019/11/IMG_20191028_152331-1-scaled.jpg)
 
 Sonbahar yaprakları dökülüyor kucağıma.
 

@@ -28,4 +28,4 @@ Toprak kokusu, asfalt ve egzoz kokusuna karıştı. Aşırı kentleşmenin kurba
 
 Seninle tanıştığımız yerde, bu sefer seni tanıdım. Keyifli, kısa bir sohbet sonrası, tek başıma evimin yolunu tuttum.
 
-http://opinionpickle.com/asklar-ve-dertler/tanisma/
+https://opinionpickle.com/asklar-ve-dertler/tanisma/

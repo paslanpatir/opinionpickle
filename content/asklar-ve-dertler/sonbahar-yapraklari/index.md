@@ -16,7 +16,7 @@ cover:
 ---
 Penceremi açtım. İçeri girip zorla oyun oynamaya çalışan yavru bir kedi gibi döküldü sonbahar yaprakları. Kimisi dönüşümünün başında ve hala taşıyor yeşilini gururla, kimisi gün batımıyla yarıştırıyor nar kırmızısı çehresini. Ne etliye ne de sütlüye karışan mağrur sarı yapraklarsa sessizliklerini avucumun içinde bozuyorlar. Yaprakları sıkıp un ufak etmek oldum olası keyif vermiştir. Duyduğum hazzın bir çeşit şiddet eğilimi olmasından şüphelenmiştim bir süre. Fakat, daha sonra fark ettim ki, onların sessizliğini, oradan oraya savruluşlarını izlemek onlara yapabileceğim en gaddar haksızlık. Kıymetleri bilinemeden yitip gidecekler toprak anada ve sadece ayrılıklı romantik aşk filmlerinde dekor olarak kalacaklar. Sonuçta ne renkleri kırmızılar gibi albenili ne de yaşları yeşiller gibi genç. Fakat, onların bambaşka bir çekiciliği var: Sesleri.. Çeneleri düşer meltemin dolu dizgin heyecanına kapılıverdiklerinde. Canlıların her bir adımı altında döktürürler orijinal bir ezgi. Aşkları da gürültülüdür, birbirlerine her temaslarında uğuldar gözü pek, cengaver yürekleri..
 
-![](http://opinionpickle.com/wp-content/uploads/2019/10/IMG_20190824_184034-1024x768.jpg)
+![](https://opinionpickle.com/wp-content/uploads/2019/10/IMG_20190824_184034-1024x768.jpg)
 
 ODTÜ, 2019
 

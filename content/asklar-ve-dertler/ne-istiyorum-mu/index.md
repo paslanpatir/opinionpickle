@@ -46,4 +46,4 @@ Hmmm.. Benim hayaliiiim.......
 Aman kötü düşünme, başına gelir.  
 Sakın iyi düşünme, olacağı varsa da olmaz.
 
-http://opinionpickle.com/asklar-ve-dertler/ne-istiyorum/
+https://opinionpickle.com/asklar-ve-dertler/ne-istiyorum/

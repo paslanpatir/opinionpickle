@@ -12,7 +12,7 @@ canonicalURL: "https://opinionpickle.com/pages/privacy-policy/"
 
 ## Who we are
 
-Our website address is: http://opinionpickle.com.
+Our website address is: https://opinionpickle.com.
 
 ## What personal data we collect and why we collect it
 

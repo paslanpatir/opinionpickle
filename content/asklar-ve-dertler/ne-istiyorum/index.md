@@ -24,4 +24,4 @@ Korkaklar! Ne yaptınız kendiniz için? Ne zaman düşünmeye başlasanız 'ço
 
 Al sana istediğin şey : Değiştirmek istediğin sen ve gerçekle sınırları çizilmiş, manipulasyona uğramış **bir şey**.
 
-http://opinionpickle.com/asklar-ve-dertler/ne-istiyorum-mu/
+https://opinionpickle.com/asklar-ve-dertler/ne-istiyorum-mu/

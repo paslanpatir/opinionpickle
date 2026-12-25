@@ -31,7 +31,7 @@ Bir defa demiştin ya, seni canını acıtmak isteyecek kadar çok seviyorum diy
 
 Son zamanlarda birbirimize sevgimiz önü alınamaz bir çığ gibi  artıyor. Sonu nereye gidecek? Açıkçası sonundan korkuyorum ama bu yazıda böyle depresif konulara girmeyeceğim. Fakat bu yoğun sevgimin kurbanıyım. Sabahları gözlerimi ilk açtığım anda da, yatarken başımı yastığa gömdüğüm anda da seni ne kadar sevdiğimi hissediyorum. Günlerim senin yanında uyandığımda daha güzel, ben daha mutluyum. Gecelerim senin koynunda huzur dolu. Sevişmelerimiz sana sevgimi anlatma çabam.
 
-![](http://opinionpickle.com/wp-content/uploads/2019/10/IMG-20180810-WA0000-1024x767.jpg)
+![](https://opinionpickle.com/wp-content/uploads/2019/10/IMG-20180810-WA0000-1024x767.jpg)
 
 Geçen gece, bana sıkı sıkı sarıldığın bir an, iç çektin önce, sonra “Seni.. çok seviyorum” dedin. Bana hislerini böyle güzel anlatmayı ve öğretmeyi ne zaman öğrendin şapşal.
 

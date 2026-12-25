@@ -22,4 +22,4 @@ Artık bu kategorinin altında, söyleyecek sözü olan ve bunu paylaşmak istey
 
 Birlikte üretelim, birbirimize cesaret ve destek verelim yeter ki. Seveceğinize inanıyorum.
 
-Ve açılışı Esra Nalbant ile yapıyoruz: <http://opinionpickle.com/dostlarla-bes-cayi/kameravematara/>
+Ve açılışı Esra Nalbant ile yapıyoruz: <https://opinionpickle.com/dostlarla-bes-cayi/kameravematara/>
