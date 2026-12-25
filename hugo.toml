@@ -8,6 +8,9 @@ canonifyURLs = false
 theme = "PaperMod"
 timeZone = "Europe/Istanbul"
 
+[services.googleAnalytics]
+id = "G-DH4WRHR9G9"
+
 [params.label]
 icon = "/logo.png"
 iconHeight = 40
