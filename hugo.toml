@@ -93,3 +93,6 @@ text = ""
   name = "Dostlarla Beş Çayı"
   url = "/dostlarla-bes-cayi/"
   weight = 6
+
+[services.googleAnalytics]
+  id = "G-DH4WRHR9G9"
