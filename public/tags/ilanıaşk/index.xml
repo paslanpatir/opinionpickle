@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Ilanıaşk on  </title>
+    <link>http://localhost:1313/tags/ilan%C4%B1a%C5%9Fk/</link>
+    <description>Recent content in Ilanıaşk on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Sun, 03 Sep 2023 21:01:30 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/ilan%C4%B1a%C5%9Fk/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>gece</title>
+      <link>http://localhost:1313/asklar-ve-dertler/gece/</link>
+      <pubDate>Sun, 03 Sep 2023 21:01:30 +0000</pubDate>
+      <guid>http://localhost:1313/asklar-ve-dertler/gece/</guid>
+      <description>Deniz, rüzgar ve aşk temalı en güzel gece şiiri. Sevgiliye duyulan özlemi ve gecenin büyüleyici atmosferini anlatan duygusal mısraları hemen keşfedin.</description>
+    </item>
+  </channel>
+</rss>

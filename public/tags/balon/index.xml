@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Balon on  </title>
+    <link>http://localhost:1313/tags/balon/</link>
+    <description>Recent content in Balon on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Sun, 13 Oct 2024 22:24:55 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/balon/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Balonun macerası</title>
+      <link>http://localhost:1313/sanrilar/balonun-macerasi/</link>
+      <pubDate>Sun, 13 Oct 2024 22:24:55 +0000</pubDate>
+      <guid>http://localhost:1313/sanrilar/balonun-macerasi/</guid>
+      <description>Bir balonun market reyonundan gökyüzüne uzanan etkileyici ve felsefi hikayesi. Hayatın anlamını ve mutluluğu bir balonun gözünden keşfedin.</description>
+    </item>
+  </channel>
+</rss>

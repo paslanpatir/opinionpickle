@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Kavga on  </title>
+    <link>http://localhost:1313/tags/kavga/</link>
+    <description>Recent content in Kavga on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Wed, 20 Nov 2024 23:34:18 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/kavga/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Renklerim</title>
+      <link>http://localhost:1313/asklar-ve-dertler/renklerim/</link>
+      <pubDate>Wed, 20 Nov 2024 23:34:18 +0000</pubDate>
+      <guid>http://localhost:1313/asklar-ve-dertler/renklerim/</guid>
+      <description>Aşkın farklı evrelerini mor, kırmızı, sarı, mavi ve yeşil renklerle anlatan bu duygusal deneme ile romantik bir yolculuğa çıkın. En derin hisler ve tutku dolu sözler.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Ayrılıklar on  </title>
+    <link>http://localhost:1313/tags/ayr%C4%B1l%C4%B1klar/</link>
+    <description>Recent content in Ayrılıklar on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Thu, 23 Oct 2025 02:13:20 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/ayr%C4%B1l%C4%B1klar/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ayrılığın fazları</title>
+      <link>http://localhost:1313/ayrilikli-gunler/ayriligin-fazlari/</link>
+      <pubDate>Thu, 23 Oct 2025 02:13:20 +0000</pubDate>
+      <guid>http://localhost:1313/ayrilikli-gunler/ayriligin-fazlari/</guid>
+      <description>Ayrılığın fazları nelerdir? Haklılık, özlem ve kabullenme gibi ayrılık süreci aşamalarını keşfederek bu zorlu dönemi nasıl atlatacağınızı öğrenin.</description>
+    </item>
+  </channel>
+</rss>

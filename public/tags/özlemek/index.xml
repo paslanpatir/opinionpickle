@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Özlemek on  </title>
+    <link>http://localhost:1313/tags/%C3%B6zlemek/</link>
+    <description>Recent content in Özlemek on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Sun, 19 Oct 2025 21:30:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%C3%B6zlemek/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>özlem üzerine</title>
+      <link>http://localhost:1313/asklar-ve-dertler/ozlem/</link>
+      <pubDate>Sun, 19 Oct 2025 21:30:00 +0000</pubDate>
+      <guid>http://localhost:1313/asklar-ve-dertler/ozlem/</guid>
+      <description>Özlemim yeniye uyum sancısı. Canlı gözlerinin, ışığı belli belirsiz bir çift siluete dönüşmesini yoğun bir hüzünle ve dehşetle izliyorum. Bir süre sonra, herkes gibi birisine dönüşeceğini bilmek; hayatımdaki varlığının önemsizleşmesini beklemek beni çok üzüyor, hatta belki seni terk etmekten de ağır bu. Özlem, bu yitik hikayede sana can hıraş tutunma çabam..</description>
+    </item>
+  </channel>
+</rss>

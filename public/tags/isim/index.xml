@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Isim on  </title>
+    <link>http://localhost:1313/tags/isim/</link>
+    <description>Recent content in Isim on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Fri, 29 Nov 2024 20:22:48 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/isim/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>İsim</title>
+      <link>http://localhost:1313/asklar-ve-dertler/isim/</link>
+      <pubDate>Fri, 29 Nov 2024 20:22:48 +0000</pubDate>
+      <guid>http://localhost:1313/asklar-ve-dertler/isim/</guid>
+      <description>İsimlerin insan ruhundaki derin etkisini ve aşkın tınısını keşfedin. İsimlerin sadece birer yansımadan ibaret olup olmadığını sorgulayan edebi bir yolculuk</description>
+    </item>
+  </channel>
+</rss>

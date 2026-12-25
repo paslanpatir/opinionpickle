@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Palyaço on  </title>
+    <link>http://localhost:1313/tags/palya%C3%A7o/</link>
+    <description>Recent content in Palyaço on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Sun, 15 Feb 2026 22:26:12 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/palya%C3%A7o/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Çocukluk</title>
+      <link>http://localhost:1313/asklar-ve-dertler/cocukluk/</link>
+      <pubDate>Sun, 15 Feb 2026 22:26:12 +0000</pubDate>
+      <guid>http://localhost:1313/asklar-ve-dertler/cocukluk/</guid>
+      <description>Palyaço metaforu üzerinden ego, kimlik ve içimizdeki çocuğu keşfeden; masumiyet ile arzu arasında gidip gelen şiirsel ve geceden gündüze uzanan bir hikaye.</description>
+    </item>
+  </channel>
+</rss>

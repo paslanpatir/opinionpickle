@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Pages on  </title>
+    <link>http://localhost:1313/pages/</link>
+    <description>Recent content in Pages on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Thu, 12 Dec 2019 17:16:57 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/pages/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hakkımda</title>
+      <link>http://localhost:1313/pages/hakkimda/</link>
+      <pubDate>Thu, 12 Dec 2019 17:16:57 +0000</pubDate>
+      <guid>http://localhost:1313/pages/hakkimda/</guid>
+      <description>&lt;p&gt;Nice muhtemel kötü isim önerilerine karşı, 90ların popüler isminde direten ablamın yılgınlık nedir bilmez iradesi sayesinde ismim nihayetinde Pelin olarak kayda geçirilmiş. Bir mücadele ile başlayan kimliğimle, şimdilerde 30&amp;rsquo;lu yaşlarında bir yeni yetmeyim. Yaşın detayına lüzum yok. Ne de olsa, her yaş, aslında yeni yetme bir çocukluk. İşte ben de tüm bu karmaşık duygular denizinde derme çatma bir salla bu duyguların izinden cesaretle kürek çekmeye çalışıyorum.&lt;/p&gt;
+&lt;p&gt;Bazen sele kapılıp alabora oluyor bazen de dingin sulardan sıkılıp kendi başıma işler açıyorum. Büyümek tek başına çekilmez bir sancıdır, o yüzden bu serüvene sizi de katarak büyümek istiyorum.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

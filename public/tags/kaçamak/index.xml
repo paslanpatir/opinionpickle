@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Kaçamak on  </title>
+    <link>http://localhost:1313/tags/ka%C3%A7amak/</link>
+    <description>Recent content in Kaçamak on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Wed, 08 Oct 2025 22:15:41 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/ka%C3%A7amak/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>tekinsiz meydan</title>
+      <link>http://localhost:1313/asklar-ve-dertler/tekinsiz-meydan/</link>
+      <pubDate>Wed, 08 Oct 2025 22:15:41 +0000</pubDate>
+      <guid>http://localhost:1313/asklar-ve-dertler/tekinsiz-meydan/</guid>
+      <description>Tekinsiz bir meydanda tesadüfen başlayan derin bir karşılaşmanın hikayesi. İstanbul&amp;rsquo;a uzanan romantik ve melankolik bir anlatı sizleri bekliyor.</description>
+    </item>
+  </channel>
+</rss>

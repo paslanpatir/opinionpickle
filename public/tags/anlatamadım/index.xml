@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Anlatamadım on  </title>
+    <link>http://localhost:1313/tags/anlatamad%C4%B1m/</link>
+    <description>Recent content in Anlatamadım on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Sat, 18 Oct 2025 00:03:18 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/anlatamad%C4%B1m/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>anlatamadım</title>
+      <link>http://localhost:1313/sanrilar/anlatamadim/</link>
+      <pubDate>Sat, 18 Oct 2025 00:03:18 +0000</pubDate>
+      <guid>http://localhost:1313/sanrilar/anlatamadim/</guid>
+      <description>Kendini ifade etmenin zorluğu ve kelimelerin yetersizliği üzerine derin bir içsel yolculuk. Duygular, renkler ve sessizliğin hikayesi burada.</description>
+    </item>
+  </channel>
+</rss>

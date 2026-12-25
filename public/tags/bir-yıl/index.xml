@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Bir Yıl on  </title>
+    <link>http://localhost:1313/tags/bir-y%C4%B1l/</link>
+    <description>Recent content in Bir Yıl on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Fri, 02 Jan 2026 23:52:31 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/bir-y%C4%B1l/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bir yıl</title>
+      <link>http://localhost:1313/ayrilikli-gunler/bir-yil/</link>
+      <pubDate>Fri, 02 Jan 2026 23:52:31 +0000</pubDate>
+      <guid>http://localhost:1313/ayrilikli-gunler/bir-yil/</guid>
+      <description>Bir yılın dört mevsimi, nergisler, kediler ve anılarla geçen koca bir senenin duygusal hikayesi. Zamanın hızını ve yaşamın döngüsünü hissetmeye hazır olun.</description>
+    </item>
+  </channel>
+</rss>

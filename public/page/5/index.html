@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="tr" dir="auto" data-theme="auto">
+
+<head>
+	<meta name="generator" content="Hugo 0.160.1"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>Opinion Pickle</title>
+
+<meta name="description" content="Opinion Pickle blog">
+<meta name="author" content="Pelin">
+<link rel="canonical" href="http://localhost:1313/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.66a123aae833e276931f90d52398b08ee971c78fb9639fe1e52c20e0fe18c233.css" integrity="sha256-ZqEjqugz4naTH5DVI5iwjulxx4&#43;5Y5/h5Swg4P4YwjM=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/index.xml" title="rss">
+<link rel="alternate" hreflang="tr" href="http://localhost:1313/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><meta property="og:url" content="http://localhost:1313/">
+  <meta property="og:site_name" content="Opinion Pickle">
+  <meta property="og:title" content="OpinionPickle">
+  <meta property="og:description" content="Karmaşık duygular denizinde bir sal">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="OpinionPickle">
+  <meta name="twitter:description" content="Karmaşık duygular denizinde bir sal">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Opinion Pickle",
+  "url": "http://localhost:1313/",
+  "description": "Opinion Pickle blog",
+  "logo": "http://localhost:1313/favicon.ico",
+  "sameAs": [
+      
+  ]
+}
+</script>
+</head>
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title="Opinion Pickle (Alt + H)">
+                <img src="http://localhost:1313/logo.png" alt="" aria-label="logo"
+                    height="40">Opinion Pickle</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="http://localhost:1313/" title="Ana Sayfa">
+                    <span class="active">Ana Sayfa</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/asklar-ve-dertler/" title="Aşklar ve Dertler">
+                    <span>Aşklar ve Dertler</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/ayrilikli-gunler/" title="Ayrılıklı Günler">
+                    <span>Ayrılıklı Günler</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/betimlemeler/" title="Betimlemeler">
+                    <span>Betimlemeler</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/sanrilar/" title="Sanrılar">
+                    <span>Sanrılar</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/dostlarla-bes-cayi/" title="Dostlarla Beş Çayı">
+                    <span>Dostlarla Beş Çayı</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main"> 
+<div class="md-content"><p>Karmaşık duygular denizinde bir sal</p>
+
+
+</div>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">ihanet
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Doğumu cehalettendi. Aşkından pişmanlık duyacak bir çiftin belası olacaktı sonradan.
+Annenin saçını süpürge ettiği, babanın sevgiliyle gününü gün ettiği gelecek bu kadar yakınken, doğumu belki de başına gelebilecek en kötü şeydi ve daha en başından ailesi tarafından dokuz aylık bir çabanın sonunda lanetlenmişti işte. Böyle bir başlangıçtan sonra ölümünden kendisi mesul tutulamazdı. Fakat doğumunun sorumluluğunu üstlenemeyen ailesi, ölüm kararını da onun omuzlarına yıkmışlardı. Oysa, her bebeğinki gibi şaşkın başladı hayatı. Yalnız, ağlaması öyle derindendi ki, ebe bile iç geçirdi bu bahtsız çocuk için. Mahallenin sümüklü ve pis çocuğuydu. Yine de benim en yakın arkadaşımdı. Hayrandı da bana. Belki bir dönem ben de onu sevmişimdir. Sevmediğim bebeleri döverdik birlikte. Sonra eve gider, annemin yaptığı yemekleri de bir güzel yine birlikte yerdik. Gece olunca, eğer hala eğleniyorsak, annesine gider izin alırdık, sonra bize gelir yer yatağına uzanırdık. Kız ve erkeğiz ya, aramıza bir de yastık koyardık. Sabahlara günaydın diyerek uyanırdık o zaman. Henüz çocukluğumuz yüreklerimizdeki karanlıkla baş edebilirken..Hatırlamadığım bir sebepten konuşmayı kestim onunla ve sadece ’eski bir mahalle arkadaşım’ sıfatı olan bir ‘hçckimse’ye dönüştü. Bugün ölüm haberi bile ilk başta pek etkilemedi. İki defa denemiş daha önce. Bu sefer şansa bırakmamış ve kafasına sıktığı tek bir kurşunla sonlandırmış çabalarını. Karanlığını görmüştüm de görmezden gelmiştim. Şanssızlığından vebadan korkar gibi korkmuş ve ondan kaçmıştım. Kayıp birisi, demiştim bir sefer bizimkilere ondan bahsederken. Dikkatli olun!, diye uyarmıştım. Ona ihanet etmek bu kadar kolaydı işte. O herkesin ihanet ettiği birisiydi. Bir tek bizimkiler sevdiler onu, iyi çocuk, temiz çocuk dediler ama ben güvensizlik ektim yüreklerine. İhanetim daha da kötücülleşti ve onu infaz etmek benim için bu kadar kolaydı. Ve arkasından döktüğüm gözyaşları beni damla damla daha da çirkinleştiriyor. İlk damla bencilsin diyerek, ikincisi onu ötekileştirdin.. Ve hala onun gidişinden çok, ihanetimin ağırlığından ağlıyorum.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2023-07-31 17:58:38 +0000 UTC'>31 Temmuz 2023</span>&nbsp;·&nbsp;<span>2 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to ihanet" href="http://localhost:1313/ayrilikli-gunler/ihanet/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">seninle, zaman*
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Tek tek benlerini saydım. patates gibisin sevgilim.. yumru yumru vücuduna dağılmış benlerin. Bir de ben varım, sayarken dahil ettiğim. Ellerim göğsünün, gözlerimse boynunun bir parçası olmuş.. Boylu boyunca uzanıyorum sana. hava sıcak ve sen sırımsıklamsın. Kokun hapsolmuş gerdanından kulak arkasına kadar. Nefes alıp veriyorum.. işte böyle böyle kokunu ben kaptım bütün bir sabah.
+Acaba sinmiş midir benim de kokum sana?
+Ellerim öyle kolay kolay durmaz yanında.
+Sevmek istiyorum seni doya doya.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2023-07-30 03:04:42 +0000 UTC'>30 Temmuz 2023</span>&nbsp;·&nbsp;<span>2 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to seninle, zaman*" href="http://localhost:1313/asklar-ve-dertler/seninle-zaman/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">İKİLEM
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Topuklarımda ileri doğru uzanıp yaslandım göğsüne
+Kalp atışların müziğin ritmini çoktan yakalamıştı
+ve ben geç kalmışlık hissiyle sımsıkı sarıldım bedenine
+Nefesin boynumdan gerdanıma inen bir patika yapmıştı bile
+Huzurla sakinleştim önce, derin bir nefes çektim göğsünde
+Kimbilir kaç kadınla danstan sonra silikleşen parfümün
+derinden ve hale tazeydi, bir nefes de bu güzel koku için çektim içime
+Artık müzik de sızmıştı bedenime, seninle dansımız başladı birdenbire
+Hoyratsın çocuk, hem de arlanmaz bir yeniyetme
+Senin yaşamışlıklarını sayar bir de unutmuşluklarımı koyarım seninkilerin üzerine
+Ama n’aparsın, aynı oyunlara defalarca düşmüş bir romantiğim ben de
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2023-07-28 11:55:14 +0000 UTC'>28 Temmuz 2023</span>&nbsp;·&nbsp;<span>2 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to İKİLEM" href="http://localhost:1313/asklar-ve-dertler/ikilem/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">İstanbul ve Martıları
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Yollar ayaklarımın altında akıyor. Arnavut kaldırımları hikayelerle dolu. Daha iyi duymak için ayakkabılarımı çıkarıyorum. Kauçuk tabanın Yeni Dünya’dan taşıdığı kölelerin çığlıkları, yerini Galata’nın külhan beylerinin nidalarına, yosmalarının işveli gülüşlerine ve alkolle zerk edilmiş fıçılarının tokuşma seslerine bırakıyor. İstanbul’un korosunda, elbette, martıların histerik çığlıklarını da unutmamak lazım.
+İstanbul’un martıları çeşit çeşittir. Örneğin, Rumeli’nin kuzeyinde taze balıkla avlanan martıları, zamanla balıkçılardan haraç kesen gürbüz kabadayılara evrilmiştir. Ne ıspanakla büyümüş balıkçılar ne de Karadeniz’e sığmayan öfkeli rüzgarlar Kuzeydeki martılara kafa tutabilir. Yalnızca Haliç’in martıları meydan okuyabilir onlara. Haliç martıları, birleşmiş milletler gibidir. Sütlüce’dekilerin naifliği, Eyüp’tekilerin gözü pekliği, Eminönü’ndekilerin züppeliği ve Balat’takilerin zekasıyla; hepsi farklı da olsa birlikte güçlüdür. Bu yüzden Alibeyköy martılarının etliye sütlüye karışmayan tavrı, bu iki grup arasına doğal bir bariyer koymuştur. Kadıköy martıları ise bambaşkadır. Onlar keyif peşindedir. Bu karmaşada mutluluğun sırrını bilecek kadar akıllı ve muziplerdir. Galata martılarına gelince, onlar da ekmek aslanın ağzında yaşasalar da cümbüşe oldukça düşkünlerdir.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2023-02-01 23:35:06 +0000 UTC'>1 Şubat 2023</span>&nbsp;·&nbsp;<span>2 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to İstanbul ve Martıları" href="http://localhost:1313/sanrilar/istanbul-ve-martilari/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">yük
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Bugün, sevdiğim her şey bana yük. Kendime bile fazlayım bugün. Bütün derimi soyup, kaslarımı teker teker kopartmak istiyorum. Lime lime edeceğim onları ve bana gücü anımsatan ne varsa. Kol kaslarımı en sona saklayacağım. Güçten bihaber ve zararsızlar, yine de onları da dişlerimle kopartacağım. Geriye kalanlarla da önce aç sokak köpeklerini besleyeceğim. Dalağım ve karacigerimi en çelimsizlere, iri yarı olanlaraysa bağırsaklarımı vereceğim. Kalbimi iflah olmaz erkeklere futbol topu gibi sektirmeleri için teslim edeceğim. Dilim, damağım ve ciğerlerimi bu ülkeninin geri kafalı dayı ve teyzelerine karşı mücadeleye katıp iskeletimi de yüzyıllar sonrası için bir uzaylı müzesine bağışlanmak üzere yerin yedi kat altına gömeceğim. Cehennemde ızdırapla kavrulanları fosilleşecek kemiklerimle tasvir edecekler. Ancak bu şekilde, belki de yalnız böyle, kendimden kurtulabileceğim.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2023-01-23 22:20:55 +0000 UTC'>23 Ocak 2023</span>&nbsp;·&nbsp;<span>2 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to yük" href="http://localhost:1313/asklar-ve-dertler/yuk/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Akışına bırakmak
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Salına salına, kalçamı savura savura yürüyorum. Her adımımda sonbaharın terk ettiği sarı yaprakların can çekişini duyuyorum. Siyasi akıma ayak uydurup yapraklarla ve eski aşklarımla helalleştim ve sahile iniyorum. Kandilli’nin orman kokusu dolmuş Bebek koyuna. Şileplerden kaçan dalgalar ayaklarımda dağılıyor. Üzerime sinen deniz kokusuyla bir yosuna dönüşüveriyorum. Muzip güneşin oyunlarından birisi bu, bir yeşile bir maviye çalıyor rengim. Şaşkına dönen balıklar bir bir oltalara takılıyor. Balıkçılar balıkların çırpınışını boğulmalarından sansa da, balıklar korkuyla karışık şaşkınlıktan hıçkırıyor yalnızca.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2022-12-28 01:42:04 +0000 UTC'>28 Aralık 2022</span>&nbsp;·&nbsp;<span>3 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to Akışına bırakmak" href="http://localhost:1313/sanrilar/yosun/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Kapı
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kapının çalındığını duydum. Açtım, baktım, yoksun. Oysa biraz önce oradaydın, biliyorum. Kapının kolunda sıcaklığına rastladım. Odama kapının altından süzülen odunsu turunçgil kokunu tanıdım. İşte buradaydın, kapımın önünde bekledin ama sana kapıyı açmamdan korktun.
+Sana daha bir hafta önce bir kapıyı açmıştım. Geç denemeyecek ama uykuya hazırlandığım bir saatte telefonumun yanıp sönen ışığı haber verdi geldiğini. Önce görmezden geldim, çünkü senin geldiğinden habersizdim. Sevenlerimin hatrına, bir güzellik yapmak adına, kabarık saçlarımı omzuma örterek soğuk koridoru geçtim, paçalarımı hafif yukarı çekerek merdivenleri indim. Kapının öte yanından silüetin önüme sere serpe uzanmıştı. Beni yatağımdan çıkartan bu yabancının tüm bedenini ezerek, kapı kolunu çevirip içeri buyur ettim. Yüzüme takma bir gülümseme yerleştirip, basit bir ‘selam’ verdim. Oysa aklımdan geçen şuydu: Senin Endamın Lokmasıdır Aşk Meyvemizin.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2022-09-24 04:46:08 +0000 UTC'>24 Eylül 2022</span>&nbsp;·&nbsp;<span>2 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to Kapı" href="http://localhost:1313/asklar-ve-dertler/kapi/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Öyle bi&#39; nefret
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>https://youtu.be/ooQYkLwGJWc
+Üstüme İstanbul’u alıp çıktım evden. İstanbul benim için 1900lerin başı: içimde gergin bir neşe. Şişhane’den Tatavla’ya kırdım dümeni. Tepebaşı’ndan tırmandım yukarı, dosdoğru mesnetsiz aşk yeminlerine. Her zamanki mahalle barımıza girdim.. İki 50’lik söyledim. Birisini afiyetle içtim, içtikçe cana kana geldim. Diğerini de gömmüşlerimin (açıkça da belirteyim; senin) hayrına, bardağın dibini görmüş bahtsızlara paylaştırdım. Hızla boşalan kupam ziyaretin kısa’sını makbul bulmuştu, ama oysa beni bir süre daha ağırlamanı dilerdim.
+Senden nefret ettiğimi fark etmem çok sürmedi. Ayrılık 3 vakte zerk edilir bedene. Önce iştahsızlık ve ardından kabızlık olarak vuku bulur. Görünür fiziksel etkilerin ardından daha fenası, inkar ve beklentiler beyne illet olur. Fakat en üzücü kısmı, sonrasıdır. Kabullenme ve terk etme.. Hayallerin terki ve beklentilerin vefatı mutlak bir gridir: Siyahla beyaz arasında, her ikisi de olamamış biçimsiz ve kararsız bir şey.. Gri, parlağı matlaştırır, matı parlaklaştırır. Cıvıl cıvıl pekiştirmesi yasaktır, ’normal’ ise tek kabuldür.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2022-02-23 00:52:59 +0000 UTC'>23 Şubat 2022</span>&nbsp;·&nbsp;<span>3 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to Öyle bi&#39; nefret" href="http://localhost:1313/asklar-ve-dertler/oyle-bi-nefret/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Çıldırtan kadınlar
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Uyuyan güzele sinirliyim.
+Tacizcisini bekler sere serpe. ‘Erkeklik’lerini yarıştıran testosteron varillerinin
+ödülü bedenidir.
+Peki ya Rapunzel, Halat olarak kullandığı saçını kuleden sallayıp bir adamın ağırlığını taşıyabilecek boynu vardır ama saçının ucunu bir yere bağlayıp kendini kuleden indiremez. Böyle de aptaldır.
+Sindirella, fakir ama gururlu kızımız,
+Periden kendi hayatını kurabilmek için destek değil,
+halkın sırtından geçinen züppe bir delikanlının ‘parti’sine gidebilmeyi ister. Sırf cam ayakkabı giyebildiği için ona aşık olduğunu iddia eden bir adama ikna olacak kadar da kişiliksizdir. Onu tanımlayan tek şeyin bir ayakkabı kalıbı olduğu, silik bir insandır.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2021-11-12 02:05:51 +0000 UTC'>12 Kasım 2021</span>&nbsp;·&nbsp;<span>1 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to Çıldırtan kadınlar" href="http://localhost:1313/betimlemeler/cildirtan-kadinlar/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Sende akşam
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Akşamı sende biten bir güne, merhaba!
+Merhaba, iştahımı kaçıran, avare kelebeklerim.
+Merhaba, ayak direyen saatler.
+Merhaba, gelmek bilmeyen otobüs..
+Nefessiz ve sıcak gecelerden biri daha İstanbul’da. Sen kokulu bir damla ter dolanıyor sırtımda. Belime vardığında, doğduğu topraklara geri dönüyor yeniden. Çocuksun sen, sek sek oynuyor ellerin pervasızca. Ötesi berisi yok, sadece şu anı yaşıyorum yanında. Yüzün avuçlarıma doluyor, bir tek sevgi barınıyor dokunuşlarımda. Sen de biliyorsun bunu; gözlerinin siyahına çekip alıyorsun beni. Boyut değiştiriyor, şekilden şekile giriyor görüntüm. Bir senin gördüğün ben var, bir de sana bakan ben. İstediğine git,
+varsa yoksa sen.. Yalnızca ben ve sen..
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2021-09-04 19:17:10 +0000 UTC'>4 Eylül 2021</span>&nbsp;·&nbsp;<span>1 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to Sende akşam" href="http://localhost:1313/asklar-ve-dertler/sende-aksam/"></a>
+</article>
+<footer class="page-footer">
+  <nav class="pagination">
+    <a class="prev" href="http://localhost:1313/page/4/">
+      «&nbsp;Önceki&nbsp;
+    </a>
+    <a class="next" href="http://localhost:1313/page/6/">Sonraki&nbsp;&nbsp;»
+    </a>
+  </nav>
+</footer>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="http://localhost:1313/">Opinion Pickle</a></span> · 
+
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var toplink = document.getElementById("top-link");
+    window.onscroll = function () {
+        const scrollThreshold = window.innerHeight;
+        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
+            toplink.classList.remove("hidden");
+        } else {
+            toplink.classList.add("hidden");
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>

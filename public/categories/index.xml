@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Categories on  </title>
+    <link>http://localhost:1313/categories/</link>
+    <description>Recent content in Categories on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Mon, 16 Mar 2026 03:22:09 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Asklar-Ve-Dertler</title>
+      <link>http://localhost:1313/categories/asklar-ve-dertler/</link>
+      <pubDate>Mon, 16 Mar 2026 03:22:09 +0000</pubDate>
+      <guid>http://localhost:1313/categories/asklar-ve-dertler/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Betimlemeler</title>
+      <link>http://localhost:1313/categories/betimlemeler/</link>
+      <pubDate>Sat, 21 Feb 2026 01:48:27 +0000</pubDate>
+      <guid>http://localhost:1313/categories/betimlemeler/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ayrilikli-Gunler</title>
+      <link>http://localhost:1313/categories/ayrilikli-gunler/</link>
+      <pubDate>Thu, 19 Feb 2026 01:25:33 +0000</pubDate>
+      <guid>http://localhost:1313/categories/ayrilikli-gunler/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sanrilar</title>
+      <link>http://localhost:1313/categories/sanrilar/</link>
+      <pubDate>Thu, 15 Jan 2026 21:55:38 +0000</pubDate>
+      <guid>http://localhost:1313/categories/sanrilar/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dostlarla-Bes-Cayi</title>
+      <link>http://localhost:1313/categories/dostlarla-bes-cayi/</link>
+      <pubDate>Thu, 06 Mar 2025 10:01:43 +0000</pubDate>
+      <guid>http://localhost:1313/categories/dostlarla-bes-cayi/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

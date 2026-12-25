@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Windmill on  </title>
+    <link>http://localhost:1313/tags/windmill/</link>
+    <description>Recent content in Windmill on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Sun, 03 Sep 2023 20:56:12 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/windmill/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gülüzgar</title>
+      <link>http://localhost:1313/betimlemeler/guluzgar/</link>
+      <pubDate>Sun, 03 Sep 2023 20:56:12 +0000</pubDate>
+      <guid>http://localhost:1313/betimlemeler/guluzgar/</guid>
+      <description>&lt;p&gt;Gökyüzünün çalıları rüzgar gülleri&lt;/p&gt;
+&lt;p&gt;Gösterişli gecelere açılan gün batımlarının sedeften martıları&lt;/p&gt;
+&lt;p&gt;Gün çekilirken, hülyalı rüzgarların tutkulu sevdalıları..&lt;/p&gt;
+&lt;p&gt;Kucağına dolduruverir yeryüzüne saçılan yıldızları Ve takıp takıştırıverir sevdiğine&lt;/p&gt;
+&lt;p&gt;Sevginin türküsünü dinleyen şakacı gözler içinse,&lt;/p&gt;
+&lt;p&gt;Devrilmeyi bekleyen domino taşları gibi dizilivermişler karşı tepeye&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

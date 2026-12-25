@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="tr" dir="auto" data-theme="auto">
+
+<head>
+	<meta name="generator" content="Hugo 0.160.1"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>Opinion Pickle</title>
+
+<meta name="description" content="Opinion Pickle blog">
+<meta name="author" content="Pelin">
+<link rel="canonical" href="http://localhost:1313/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.66a123aae833e276931f90d52398b08ee971c78fb9639fe1e52c20e0fe18c233.css" integrity="sha256-ZqEjqugz4naTH5DVI5iwjulxx4&#43;5Y5/h5Swg4P4YwjM=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/index.xml" title="rss">
+<link rel="alternate" hreflang="tr" href="http://localhost:1313/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><meta property="og:url" content="http://localhost:1313/">
+  <meta property="og:site_name" content="Opinion Pickle">
+  <meta property="og:title" content="OpinionPickle">
+  <meta property="og:description" content="Karmaşık duygular denizinde bir sal">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="OpinionPickle">
+  <meta name="twitter:description" content="Karmaşık duygular denizinde bir sal">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Opinion Pickle",
+  "url": "http://localhost:1313/",
+  "description": "Opinion Pickle blog",
+  "logo": "http://localhost:1313/favicon.ico",
+  "sameAs": [
+      
+  ]
+}
+</script>
+</head>
+<body class="list" id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title="Opinion Pickle (Alt + H)">
+                <img src="http://localhost:1313/logo.png" alt="" aria-label="logo"
+                    height="40">Opinion Pickle</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="http://localhost:1313/" title="Ana Sayfa">
+                    <span class="active">Ana Sayfa</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/asklar-ve-dertler/" title="Aşklar ve Dertler">
+                    <span>Aşklar ve Dertler</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/ayrilikli-gunler/" title="Ayrılıklı Günler">
+                    <span>Ayrılıklı Günler</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/betimlemeler/" title="Betimlemeler">
+                    <span>Betimlemeler</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/sanrilar/" title="Sanrılar">
+                    <span>Sanrılar</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://localhost:1313/dostlarla-bes-cayi/" title="Dostlarla Beş Çayı">
+                    <span>Dostlarla Beş Çayı</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main"> 
+<div class="md-content"><p>Karmaşık duygular denizinde bir sal</p>
+
+
+</div>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Yılın ilk günü
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Amansız bir heyecana bulandım. Kar mı daha hızlı yoksa içimdeki bu heyecanın devinimleri mi? Ihlamur koydum ocağa. Onun da içi fıkır fıkır.
+Bugün bir randevum var. Sanki bir yerden gözüm ısıran birisiyle.. Aynı mekanlara dair anılarımız farklı zamanlarda, birbirini pas geçmiş devamlı. Kaderin bu oyununda fazla diretmeden, nanik yaparak dörtlü hindi grubunun terör estirdiği soğuk bir iklime yerleşmiş. Hindiler neyse de, ben sevmem tabii soğuğu. E haliyle bana sadık kaderim de, bırakmış bu köşe kapmacayı.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2026-01-12 04:51:44 +0000 UTC'>12 Ocak 2026</span>&nbsp;·&nbsp;<span>4 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to Yılın ilk günü" href="http://localhost:1313/sanrilar/yilin-ilk-gunu/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Bir yıl
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Bir yıl, çook..
+4 mevsim var bir yılda. Karın ardından gelen soğuk, yüzüm evin sıcağıyla kavuştuğunda yakar. Sonra bahar gelir, erguvanlar açar, ufaktan hapşırıklarım başlar. Derin bir oh çekecek gibi olurum yazın, ama güneş ve sıcak çarpar bu sefer de, denizin kenarında patates biradan sonra. Sonbaharda yeni yaşımı kutlar ve Boğaz’ın keyfini çıkarırım vapurlarda. Ve sonra kış gelir yeniden, bir sürü şeyin ardından. Koskoca 4 mevsim ve yaşanacaklar var bu bir yılda.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2026-01-02 23:52:31 +0000 UTC'>2 Ocak 2026</span>&nbsp;·&nbsp;<span>1 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to Bir yıl" href="http://localhost:1313/ayrilikli-gunler/bir-yil/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">yokluğun
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Gökyüzüne kaldırdım başımı, gözlerim kapalı. Güneş göz kapaklarımı aydınlatıyor, turuncu bir hülya sarıyor gözlerimi. Seni düşünüyorum, senin sıcaklığın bu.
+Seninle yürüdüğümüz yollardan geçiyorum. Belki yine rastlarım sana.. - Duştan yeni çıkmışsın, saçların nemli. Şampuanın kokusu burnuma çalınıyor, mis gibi kokuyorsun. Tek çıktığım yokuşu, seninle el ele iniyoruz. Dantelli geç dönem 19. yüzyıl binalarının arasına sıkışmış gecekondudan bozma çirkin binalara siluetin düşüyor. Bu sokağın güzelliğini seninle keşfediyorum. Tophane’ye inerken, Rum yetimhanesinin bahçesinde bir mola veriyoruz, öksüz aşkımı evlat ediniyorsun.- Saat geç olmuş, yetimhane kapalı. Binaların ışıkları koca bir kaleydoskop gibi seninle anılarımı eğip büküp çoğaltarak bana yol boyu eşlik ediyor.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-12-20 00:52:09 +0000 UTC'>20 Aralık 2025</span>&nbsp;·&nbsp;<span>2 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to yokluğun" href="http://localhost:1313/ayrilikli-gunler/yoklugun/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Ayrılığın fazları
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Ayrılığın fazları vardır ve her bir faz kendi yoğun duygularının temasını barındırır. Herkesin ayrılığı aynıdır demek değil bu, ama ayrılık herkes için bir süreçtir. Bu süreçte her şey mübahtır: tükürdüğümüzü yalamalar, istemem yan cebime koymalar ve elimi sallasam ellisidirler.
+Burada tabi ki “çirkin” ayrılıklardan bahsetmiyorum. Yalanın gırla olduğu, sevgilinin ayıplı olduğu durumları dışarıda tutuyorum. Çünkü bu ayrılıklar, üzerine konuşmaya değmeyecek kadar çirkindir.
+Eğer ayrılık her şeye rağmen (söylenmiş/hissettirilmiş sevgi sözcükleri ve güzel anılara rağmen) kaçınılmaz olmuşsa, işte size ayrılığın genellenmiş fazları:
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-10-23 02:13:20 +0000 UTC'>23 Ekim 2025</span>&nbsp;·&nbsp;<span>4 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to Ayrılığın fazları" href="http://localhost:1313/ayrilikli-gunler/ayriligin-fazlari/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">(sizi hala sevdiğini düşündüğünüz) Eski sevgiliye dönüş rehberi
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Eski sevgilinizi unutamadınız mı? Onu sahiden de çok mu seviyorsunuz? İşte bu rehber tam size göre.
+Ama önce, ayrılığın fazlarına bir göz atmalısın: https://opinionpickle.com/ayrilikli-gunler/ayriligin-fazlari/
+Eğer eski sevgilinize dönmek istiyorsanız, işte şu adımları izlemek sizi başarıya taşıyabilir:
+Eski sevgiliniz, özlem (4.) fazına gelene kadar bekleyin. Sevgiyi gizleyen her türlü tortu duygunun (öfke, kırgınlık) çökmesini bekleyin. Zaten muhtemelen her sabah her akşam aklına geliyorsunuzdur (Geri kalan zamanlarda muhtemelen çalıştığı için bu pek mümkün olmayabilir.). Ama dikkat! ‘Geri dön Tülay’ şeklinde bir çıkış, eski sevgilinizi 1. faza geri itecektir ve bu sizin hiç de hayrınıza olmaz. İlüzyon fazının (5.) yaşanmasına izin vermelisiniz. Yapabileceğiniz en iyi şey, bu faza musallat olmaktır. Hala sonuç odaklı bir aksiyon almanızı önermem. Ondan ziyade, “Seninle vapura binmeyi isterdim. Yunus gördüğündeki heyecanını görmeyi özlüyorum.” gibi, duygusal ve eski sevgilinizde gördüğünüz ve fark ettiğinizi ima ettiğiniz özel bir anı hatırlatmak, onun gönlüne umut serpecek ve onu savunmasız bırakacaktır. Yorgunluk fazı (6.) aksiyona geçmeniz, hem de hemen geçmeniz gereken fazdır. Bu fazda, eski sevgiliniz zaten duygusal uyaran yoksunluğu çekmektedir ve bu hassas durumu lehinize çevirebilirsiniz. Ona, onu istediğinizi belirtmelisiniz. Önemli olan ‘geri’ istememenizdir. Zira, eski zaten yürümemiştir ve geri gitmek hiç de çekici bir opsiyon değildir. Onu ‘ilerisi’ için istemelisiniz. Bir hıyar değilseniz, ve eski sevgilinizi sahiden de kazanmak istiyorsanız, önce kabullenin. Giden oydu ve onu isteyen ve bunu aktif bir hedefe dönüştüren sizsiniz. Bu yüzden onu ikna etmek de size düşer. Ama şunu yap, ama bunu yap gibi koşullar, eski sevgilinizin 1. faza hızlı bir zıplama yapmasıyla tüm umutlarınızı suya düşürebilir. Bu yüzden, onu sevdiğinizi ve onun yokluğunun sizde bir acı yaratmasından ziyade, onun varlığının sizin hayatınızın renklerini canlandırdığını söyleyebilirsiniz. Eğer tüm bu fazları kaçırdıysanız, hezeyana kapılıp kesinlikle kabullenme (7.) fazında adım atmayın. Bu fazda eski sevgiliniz tabiri caizse küllerinden doğan bir anka kuşudur ve sizin varlığınız bu dönüşüm esnasında bir tehdit olarak algılanır ve sevgilliniz 1. değilse de 2. faza hızla döner ve bu sefer diğer fazları tamamlanmasına dahi gerek olmadan, 2’yi tamamlar tamamlamaz son faza, zaman, fazına ulaşır. Köprüden önceki son çıkış, tek gözü açık bekleme (8.) fazıdır. Yine de işler önceki adımlardaki kadar kolay olmayacaktır. Yokluğunuz çoktan kabullenildiği için, varlığınızı kabul ettirmek iyi düşünülmüş adımlar gerektirir. Unutmayın, burada şansınızın olmasının tek sebebi eski sevgilinizin kahrolası hormonlarıdır. Bu sebeple, kendinizi teslim etmeniz ön koşuldur. ‘Ne olursan ol, yeter ki gel’ bakış açısıyla gururunuzu derin bir uykuya almanızı öneririm. Eğer iletişim becerileriniz sınırlıysa, korkmayın. İşte size kolay bir yöntem önerisi:
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-10-23 01:32:05 +0000 UTC'>23 Ekim 2025</span>&nbsp;·&nbsp;<span>4 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to (sizi hala sevdiğini düşündüğünüz) Eski sevgiliye dönüş rehberi" href="http://localhost:1313/asklar-ve-dertler/eski-sevgiliye-donus-rehberi/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">ayrılık üzerine
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Demin son sigaramı da içtim. Senden bahsettiğimde, arkadaşım demişti ki, “Sigara gibi düşün. Ona bir zaafın var, seviyorsun da ama bırakman gerektiğini biliyorsun.. Kendin için ayrıldın ondan.. Sigara gibi düşün..”.
+Nasılsın? diye sordular bana bugün. Ne cevap verdiğimi bilmiyorum. Sahiden de hatırlamıyorum. Hala daha, nasıl olduğumu bilmiyorum. İyiyim sanırım..
+Dün hava çok güzeldi. Demek ki sadece kötü havalarda gelmiyorsun aklıma. Buna üzüldüğümü itiraf etmeliyim. Demek ki hala unutamadım seni.
+Seninle hatıralarımı düşleyecek gibi oluyorum. O sırada, çat elektrikler gidiyor. Kısa bir süre karanlığın ardından, ışıklar geri geliyor. Seni olduğun yerde, hatıralarda bırakıp, uyumaya gidiyorum. Belki yarın yine hava güzel olur ve kedi Felix balkon kapısında beni karşılar ve belki yarın, aklıma hiç gelmezsin.
+</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-10-21 01:08:32 +0000 UTC'>21 Ekim 2025</span>&nbsp;·&nbsp;<span>1 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to ayrılık üzerine" href="http://localhost:1313/ayrilikli-gunler/ayrilik-uzerine/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">özlem üzerine
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Tüy gibi hafif, kara delik gibi yoğun bir şey özlem. En ufak bir düşünceyle savrulup havada salınır. Yokluğu uçtan uca dolaşır ve gizlediğim o yokluğun devasa boyutunu resmen gözüme gözüme sokar. Yoklukta, sahiden de, yok yoktur.
+Önemsizmiş gibi bugüne dek gizlenen sıradan anların sinsi tuzağına kapılmamak işten bile değildir. Kanalda dondurma yerken bulurum kendimi ve silüetini, limon sorbenin ekşiliğini taze hissediyorumdur. Belki şarap içtikten sonra eve, yüksek ağaçların hışırtılarıyla yan yana yürüdüğümüz bir akşamdayızdır. Vapurun yardığı dalgalardan zıplayan su damlalarının nemlendirdiği yüzün hayal meral canlanır zihnimde bir an için..
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-10-19 21:30:00 +0000 UTC'>19 Ekim 2025</span>&nbsp;·&nbsp;<span>2 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to özlem üzerine" href="http://localhost:1313/asklar-ve-dertler/ozlem/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">anlatamadım
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Kelimeleri bir küfeye tıkıyorum. Ağırlaştıkça, yavaş yavaş akıtıyorum. Yine de taşıyor ve etrafa yapış yapış saçılıyorlar. Kendimi oldum olası hiç anlatamadım zaten. Nerede susmak gerekir sahi? Söylenen her fazla kelime anlatmak istediklerimden çalar; söylemediklerimse içimde pişmanlıkla kalır.
+Elime bir fırça aldım. Renkler taşsa da tuvalin dışına, zararı yok. Olan en fazla boyaya olur, ziyan olur. Olur, olur da, neden ki, ziyan olmasın işte!. Daha anlatamadan kendimi, azarlamaya başlarım. O zaman da Mahmut’u düşünürüm, gökyüzünü maviye boyamak ziyan etmez de, benim taşırdığım iki fırça darbesi mi ziyan eder? Ben yaparsam ziyan, Mahmut dalga geçerse keyifli bir betimleme. Çifte standart!.. Sığdıramıyorum renkleri tuvale. Fırçanın ucundan kaçıp etrafa saçılıyor rengarenk boyalar. Yine kendimi anlatamıyorum.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-10-18 00:03:18 +0000 UTC'>18 Ekim 2025</span>&nbsp;·&nbsp;<span>1 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to anlatamadım" href="http://localhost:1313/sanrilar/anlatamadim/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">istemeden..
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>style=“position:relative; padding-bottom:56.25%; height:0; overflow:hidden;&#34;&gt;
+wp-embed-aspect-4-3 wp-has-aspect-ratio”&gt;
+https://www.youtube.com/watch?v=ziGUywoBWYo
+Sevgilim, seni istemeden kırdım.
+Ama ben de kırıldım,
+Senden saklı da tutmadım..
+Sevgimi çorak bırakan senin kaçışlarındı.
+Parisli akşamsefalarını,
+Özenle büyüttüğüm narı;
+Mis kokulu yasemini
+Görmeni isterdim.
+Sana tangoyla sarılmayı, ve şarkının yükseldiği o büyülü anda
+Dudaklarından başka başka şarapları tatmayı;
+Odamıza usulca sızan sabah 9 aydınlığını,
+Güzel yüzünün gölgesinde selamlamak isterdim.
+Ama kıymetini bilmedin,
+Sana açılan kalbimin,
+Değersizleştirdiğin varlığımı kuytulara gizleyip
+Gözyaşlarımı pınarlarında terk ettin..
+***
+Sevgilim, seni her şeye rağmen
+Kendimden şüpheye düşecek,
+Sana tekrar tekrar dönecek kadar,
+Acizce ve utanarak sevdim..
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-10-13 18:54:34 +0000 UTC'>13 Ekim 2025</span>&nbsp;·&nbsp;<span>1 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to istemeden.." href="http://localhost:1313/ayrilikli-gunler/istemeden/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Meyveler
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>https://www.youtube.com/watch?v=X294Re4Pm48
+Çam ağaçlarının yollarını koruduğu gözlerden uzak diyarlarda,
+Okyanus dalgalarının dövdüğü kumsallarda,
+Kum tepelerinin sazlıklara uzanan yamaçlarında,
+Ölüme gönderilmişlerin çaresiz sığınaklarının arasında,
+Rüzgarın dalga geçtiği mütevazı bir şemsiyenin ardında,
+Bulutların haşlanıp pembeleştiği bir yaz akşamında,
+Adem’den de açgözlü sokuldum koynuna.
+Biçilmemiş tüylerinin basit bir kumaş altına gizlendiği diyarda,
+Rüzgarla salınan saçlarının büklüm büklüm döküldüğü kumsalda,
+Tepelerinde iki meraklı ucun yükseldiği yamaçlarda,
+Yalnızca ayrıcalıklıların keşfedebildiği galerilerin arasında,
+Ellerimin tatlı tatlı alay ettiği kibar dudaklarının ardında,
+Gökyüzünden de pembe olduğun bir yaz akşamında,
+Adem’den de aç, uzandım sofrana.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2025-10-08 23:49:56 +0000 UTC'>8 Ekim 2025</span>&nbsp;·&nbsp;<span>1 dk</span>&nbsp;·&nbsp;<span>SalSürücüsü</span></footer>
+  <a class="entry-link" aria-label="post link to Meyveler" href="http://localhost:1313/betimlemeler/meyveler/"></a>
+</article>
+<footer class="page-footer">
+  <nav class="pagination">
+    <a class="prev" href="http://localhost:1313/">
+      «&nbsp;Önceki&nbsp;
+    </a>
+    <a class="next" href="http://localhost:1313/page/3/">Sonraki&nbsp;&nbsp;»
+    </a>
+  </nav>
+</footer>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="http://localhost:1313/">Opinion Pickle</a></span> · 
+
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var toplink = document.getElementById("top-link");
+    window.onscroll = function () {
+        const scrollThreshold = window.innerHeight;
+        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
+            toplink.classList.remove("hidden");
+        } else {
+            toplink.classList.add("hidden");
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>

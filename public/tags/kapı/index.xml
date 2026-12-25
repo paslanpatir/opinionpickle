@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Kapı on  </title>
+    <link>http://localhost:1313/tags/kap%C4%B1/</link>
+    <description>Recent content in Kapı on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Sat, 24 Sep 2022 04:46:08 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/kap%C4%B1/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kapı</title>
+      <link>http://localhost:1313/asklar-ve-dertler/kapi/</link>
+      <pubDate>Sat, 24 Sep 2022 04:46:08 +0000</pubDate>
+      <guid>http://localhost:1313/asklar-ve-dertler/kapi/</guid>
+      <description>Kapıyı çaldın, ama açılıp açılmadığını bekleyemecek kadar çekiniyordun gerçeklerimizden. Kapıyı çaldın, ama hemen açamayacak kadar çekiniyordum &amp;lsquo;biz&amp;rsquo;den. Ben ayı, sense güneşi sobelemenin peşindeyken, bugünü düşünüp iç geçireceğiz. Senin beklemeyi öğrendiğin, benim ise tereddüütlerden sıyrıldığım gün; bir başka kapıyı aralamak umuduyla..</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Zaman on  </title>
+    <link>http://localhost:1313/tags/zaman/</link>
+    <description>Recent content in Zaman on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Fri, 02 Jan 2026 23:52:31 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/zaman/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bir yıl</title>
+      <link>http://localhost:1313/ayrilikli-gunler/bir-yil/</link>
+      <pubDate>Fri, 02 Jan 2026 23:52:31 +0000</pubDate>
+      <guid>http://localhost:1313/ayrilikli-gunler/bir-yil/</guid>
+      <description>Bir yılın dört mevsimi, nergisler, kediler ve anılarla geçen koca bir senenin duygusal hikayesi. Zamanın hızını ve yaşamın döngüsünü hissetmeye hazır olun.</description>
+    </item>
+    <item>
+      <title>&#39;Ne istiyorum?&#39; mu?</title>
+      <link>http://localhost:1313/asklar-ve-dertler/ne-istiyorum-mu/</link>
+      <pubDate>Wed, 22 Apr 2020 00:50:43 +0000</pubDate>
+      <guid>http://localhost:1313/asklar-ve-dertler/ne-istiyorum-mu/</guid>
+      <description>&lt;p&gt;Ne istiyorum?&lt;br&gt;
+Devamlı karşıma çıkıyorsun! Kendimle baş başa alemlerimde, arkadaşlarımla sohbetlerimde, okuduğum bloglarda , aylık burç yorumlarımda… Her yerde.. Ve sen, belalı sevgilim, yüzleşmekten ve yanıtlamaktan en korkutuğum sorusun.&lt;/p&gt;
+&lt;p&gt;Aslında, uzun zamandır benimlesin. Zihnimin bir köşesinde hep voltadaydın. Zaman zaman içime dert oldun ve görmezden geldim seni. Ya yanıtlamaktan kaçındım seni ve başka hayat memat sorularını üstüne gül kokladım ya da ufak tefek yalanlar uydurdum sana cevap niyetine. İtiraf etmeliyim ki, sana verdiğim her bir yanıt samimiydi. Sanırım bu sayede seninle aşağı yukarı 10.yılımıza girdik.&lt;br&gt;
+Dürüst ama korkakça yaşadık birlikte bunca zaman.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Kimlik on  </title>
+    <link>http://localhost:1313/tags/kimlik/</link>
+    <description>Recent content in Kimlik on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Sun, 15 Feb 2026 22:26:12 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/kimlik/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Çocukluk</title>
+      <link>http://localhost:1313/asklar-ve-dertler/cocukluk/</link>
+      <pubDate>Sun, 15 Feb 2026 22:26:12 +0000</pubDate>
+      <guid>http://localhost:1313/asklar-ve-dertler/cocukluk/</guid>
+      <description>Palyaço metaforu üzerinden ego, kimlik ve içimizdeki çocuğu keşfeden; masumiyet ile arzu arasında gidip gelen şiirsel ve geceden gündüze uzanan bir hikaye.</description>
+    </item>
+    <item>
+      <title>Kim(lik)</title>
+      <link>http://localhost:1313/sanrilar/kimlik/</link>
+      <pubDate>Mon, 10 Feb 2020 00:08:41 +0000</pubDate>
+      <guid>http://localhost:1313/sanrilar/kimlik/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=xPXWxPdQMSw&#34;&gt;https://www.youtube.com/watch?v=xPXWxPdQMSw&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Koşuyorum..&lt;/p&gt;
+&lt;p&gt;Bu adımlar bana
+ait değil.&lt;/p&gt;
+&lt;p&gt;Ben sadece yolunu
+arayan birisiyim. Yaya ışığının yeşil yandığı kavşaklarda dolanan, çatallaşan
+yollarda kendini arayan birisiyim. Yavaş davranamam. Yavaşlık beni öldürür.
+Aceleyi ben yarattım, alalaceleyi ise siz. Ben sadece hızlıydım, sizse benim
+hızımla yetinemediniz. Size.. Size yetişmeye çalışıyorum.&lt;/p&gt;
+&lt;p&gt;Bu rüzgarı ben yaratmadım. Ben sadece sizin rüzgarınızda yalpalıyorum. Size ait adımlarım birbirine dolanıyor. Can hıraş koşuyorum. Durursam yutar beni rüzgarınız. Kendimi arıyorum rüzgarınızla yarışırken. Bir ayağım yolun bir tarafından, diğeri diğer tarafından birbirine elveda diyor. İkiye bölünüyorum.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

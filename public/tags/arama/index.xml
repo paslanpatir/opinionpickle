@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Arama on  </title>
+    <link>http://localhost:1313/tags/arama/</link>
+    <description>Recent content in Arama on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Tue, 05 Nov 2024 22:52:14 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/arama/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ihlal</title>
+      <link>http://localhost:1313/ayrilikli-gunler/ihlal/</link>
+      <pubDate>Tue, 05 Nov 2024 22:52:14 +0000</pubDate>
+      <guid>http://localhost:1313/ayrilikli-gunler/ihlal/</guid>
+      <description>Eski sevgiliden gelen cevapsız aramalar ve duygusal sınırlar üzerine derin bir içsel yolculuk. Bir telefon çalışıyla başlayan alan ihlali hikayesi.</description>
+    </item>
+  </channel>
+</rss>

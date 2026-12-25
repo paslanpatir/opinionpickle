@@ -1,0 +1,16 @@
+{
+  "cover.jpg": {
+    "hash": "8d25c8a73614a4c32c97a9411eb1a3c6d8d1e4742d2331d89b530fbae16892f5",
+    "status": "optimized",
+    "settings_signature": "cover=800;image=600;jpeg=85;webp=85;png=9",
+    "is_cover": true,
+    "max_width": 800,
+    "backup_path": ".original_images\\asklar-ve-dertler\\cocukluk\\cover.jpg",
+    "changed": false,
+    "reason": "already_small_enough",
+    "old_width": 322,
+    "old_height": 366,
+    "width": 322,
+    "height": 366
+  }
+}

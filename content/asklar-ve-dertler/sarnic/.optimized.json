@@ -1,0 +1,16 @@
+{
+  "cover.jpg": {
+    "hash": "0282c75814cf38e7a0d14064d0a922817306284462bef328f8746e02c6424c5b",
+    "status": "optimized",
+    "settings_signature": "cover=800;image=600;jpeg=85;webp=85;png=9",
+    "is_cover": true,
+    "max_width": 800,
+    "backup_path": ".original_images\\asklar-ve-dertler\\sarnic\\cover.jpg",
+    "changed": true,
+    "reason": "resized",
+    "old_width": 1200,
+    "old_height": 1587,
+    "width": 800,
+    "height": 1058
+  }
+}

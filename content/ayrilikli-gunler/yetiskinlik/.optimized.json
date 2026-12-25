@@ -1,0 +1,16 @@
+{
+  "cover.jpg": {
+    "hash": "e70e7da0a0cc61d5d9f05bd53ce3ec87b77027c81ae9b3de9a871d2e1c390f5f",
+    "status": "optimized",
+    "settings_signature": "cover=800;image=600;jpeg=85;webp=85;png=9",
+    "is_cover": true,
+    "max_width": 800,
+    "backup_path": ".original_images\\ayrilikli-gunler\\yetiskinlik\\cover.jpg",
+    "changed": true,
+    "reason": "resized",
+    "old_width": 940,
+    "old_height": 945,
+    "width": 800,
+    "height": 804
+  }
+}

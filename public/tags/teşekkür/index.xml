@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Teşekkür on  </title>
+    <link>http://localhost:1313/tags/te%C5%9Fekk%C3%BCr/</link>
+    <description>Recent content in Teşekkür on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Mon, 12 Jan 2026 04:51:44 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/te%C5%9Fekk%C3%BCr/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Yılın ilk günü</title>
+      <link>http://localhost:1313/sanrilar/yilin-ilk-gunu/</link>
+      <pubDate>Mon, 12 Jan 2026 04:51:44 +0000</pubDate>
+      <guid>http://localhost:1313/sanrilar/yilin-ilk-gunu/</guid>
+      <description>Yılın ilk günü karlar altında Yıldız Parkı&amp;rsquo;nda filizlenen bir aşk hikayesi. Milongadan tanışıklığa, ıhlamur kokulu romantik bir İstanbul anısı.</description>
+    </item>
+  </channel>
+</rss>

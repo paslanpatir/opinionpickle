@@ -1,0 +1,16 @@
+{
+  "cover.jpg": {
+    "hash": "1ca1798d6fc83ae3f36a24ff99c6b8d1022c80f2f20d2d72c80efbec7958667b",
+    "status": "optimized",
+    "settings_signature": "cover=800;image=600;jpeg=85;webp=85;png=9",
+    "is_cover": true,
+    "max_width": 800,
+    "backup_path": ".original_images\\betimlemeler\\buenos-aires\\cover.jpg",
+    "changed": true,
+    "reason": "resized",
+    "old_width": 1200,
+    "old_height": 1600,
+    "width": 800,
+    "height": 1066
+  }
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Özgürlük on  </title>
+    <link>http://localhost:1313/tags/%C3%B6zg%C3%BCrl%C3%BCk/</link>
+    <description>Recent content in Özgürlük on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Thu, 15 Jan 2026 21:55:38 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%C3%B6zg%C3%BCrl%C3%BCk/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Seyyahların Karşılaşması</title>
+      <link>http://localhost:1313/sanrilar/seyyahlarin-karsilasmasi/</link>
+      <pubDate>Thu, 15 Jan 2026 21:55:38 +0000</pubDate>
+      <guid>http://localhost:1313/sanrilar/seyyahlarin-karsilasmasi/</guid>
+      <description>Agni ve Jul&amp;rsquo;un okyanus ortasındaki masalsı karşılaşmasına tanıklık edin. Kanatların, yüzgeçlerin ve seyyahların özgürlük dolu hikayesi sizi bekliyor.</description>
+    </item>
+    <item>
+      <title>Benim yerim zaten burada böyle</title>
+      <link>http://localhost:1313/betimlemeler/sokak-kedisi/</link>
+      <pubDate>Tue, 09 Apr 2024 09:34:12 +0000</pubDate>
+      <guid>http://localhost:1313/betimlemeler/sokak-kedisi/</guid>
+      <description>Sokak kedilerinin özgür ruhuna ve Cadı&amp;rsquo;nın hikayesine tanık olun. Sokakları evlere tercih eden özgür kedilerin felsefesi ve hayatın içinden bir bakış açısı.</description>
+    </item>
+  </channel>
+</rss>

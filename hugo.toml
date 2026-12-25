@@ -1,0 +1,84 @@
+baseURL = "https://opinionpickle.com/"
+title = " "
+languageCode = "tr-TR"
+defaultContentLanguage = "tr"
+enableRobotsTXT = true
+enableEmoji = true
+canonifyURLs = false
+theme = "PaperMod"
+
+[params.label]
+icon = "/logo.png"
+iconHeight = 40
+text = ""
+
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+  [markup.highlight]
+    noClasses = false
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[params]
+  env = "production"
+  title = "Opinion Pickle"
+  description = "Opinion Pickle"
+  author = "Pelin"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = false
+  ShowRssButtonInSectionTermList = true
+  disableSpecial1stPost = true
+  mainSections = ["asklar-ve-dertler", "ayrilikli-gunler","betimlemeler", "sanrilar","dostlarla-bes-cayi"]
+
+[[menu.main]]
+  identifier = "home"
+  name = "Ana Sayfa"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  identifier = "asklar-ve-dertler"
+  name = "Aşklar ve Dertler"
+  url = "/asklar-ve-dertler/"
+  weight = 2
+
+[[menu.main]]
+  identifier = "ayrilikli-gunler"
+  name = "Ayrılıklı Günler"
+  url = "/ayrilikli-gunler/"
+  weight = 3
+
+[[menu.main]]
+  identifier = "betimlemeler"
+  name = "Betimlemeler"
+  url = "/betimlemeler/"
+  weight = 4
+
+[[menu.main]]
+  identifier = "sanrilar"
+  name = "Sanrılar"
+  url = "/sanrilar/"
+  weight = 5
+
+[[menu.main]]
+  identifier = "dostlarla-bes-cayi"
+  name = "Dostlarla Beş Çayı"
+  url = "/dostlarla-bes-cayi/"
+  weight = 6

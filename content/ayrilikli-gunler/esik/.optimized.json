@@ -1,0 +1,16 @@
+{
+  "cover.jpg": {
+    "hash": "7b5beab9f59143684271e191fad4bc44051efac26163c345244d85563f88dab1",
+    "status": "optimized",
+    "settings_signature": "cover=800;image=600;jpeg=85;webp=85;png=9",
+    "is_cover": true,
+    "max_width": 800,
+    "backup_path": ".original_images\\ayrilikli-gunler\\esik\\cover.jpg",
+    "changed": true,
+    "reason": "resized",
+    "old_width": 1200,
+    "old_height": 622,
+    "width": 800,
+    "height": 414
+  }
+}

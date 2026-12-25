@@ -1,0 +1,155 @@
+.post-entry .entry-cover img {
+  max-height: 260px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.post-single .entry-cover img,
+.post .entry-cover img,
+article.post .entry-cover img {
+  max-height: 580px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.home-hero {
+  margin: 1.5rem 0 2.5rem;
+}
+
+.home-hero-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.home-kicker {
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.65;
+}
+
+.home-title {
+  margin-bottom: 1rem;
+  font-size: 2.6rem;
+  line-height: 1.1;
+}
+
+.home-intro {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+
+.featured-post {
+  margin: 2rem 0 3rem;
+}
+
+.featured-link {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  text-decoration: none;
+}
+
+.featured-cover img {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.featured-category,
+.stream-category {
+  margin-bottom: 0.5rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.65;
+}
+
+.featured-title {
+  margin: 0 0 0.8rem;
+  font-size: 2rem;
+  line-height: 1.15;
+}
+
+.featured-summary {
+  margin: 0 0 1rem;
+  line-height: 1.7;
+  opacity: 0.88;
+}
+
+.featured-read {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+.post-stream {
+  margin-top: 1rem;
+}
+
+.stream-header h2 {
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.stream-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.stream-card {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--entry);
+}
+
+.stream-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.stream-cover img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.stream-body {
+  padding: 1rem 1rem 1.2rem;
+}
+
+.stream-title {
+  margin: 0 0 0.7rem;
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+.stream-summary {
+  margin: 0;
+  line-height: 1.65;
+  opacity: 0.85;
+}
+
+@media (max-width: 900px) {
+  .featured-link {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-cover img {
+    height: 320px;
+  }
+
+  .stream-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,80 @@
+{{ define "main" }}
+
+<section class="home-hero">
+  <div class="home-hero-inner">
+    <h1 class="home-title">{{ .Title }}</h1>
+    {{ with .Content }}
+      <div class="home-intro">
+        {{ . }}
+      </div>
+    {{ end }}
+  </div>
+</section>
+
+{{ $pages := where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{ $pages = where $pages "Draft" "!=" true }}
+{{ $featured := first 1 $pages }}
+{{ $rest := after 1 $pages }}
+
+{{ with index $featured 0 }}
+  {{ $cover := "" }}
+  {{ with .Resources.GetMatch .Params.cover.image }}
+    {{ $cover = .RelPermalink }}
+  {{ end }}
+
+  <section class="featured-post">
+    <a class="featured-link" href="{{ .RelPermalink }}">
+      {{ with $cover }}
+        <div class="featured-cover">
+          <img src="{{ . }}" alt="{{ $.Title }}">
+        </div>
+      {{ end }}
+
+      <div class="featured-content">
+        {{ with index .Params.categories 0 }}
+          <p class="featured-category">{{ . }}</p>
+        {{ end }}
+        <h2 class="featured-title">{{ .Title }}</h2>
+        {{ $excerpt := .Params.summary | default (.Plain | strings.Truncate 220) }}
+        <p class="featured-summary">{{ $excerpt }}</p>
+        <span class="featured-read">Yazıya git →</span>
+      </div>
+    </a>
+  </section>
+{{ end }}
+
+<section class="post-stream">
+  <div class="stream-header">
+    <h2>Yazılar</h2>
+  </div>
+
+  <div class="stream-grid">
+    {{ range $rest }}
+      {{ $cover := "" }}
+      {{ with .Resources.GetMatch .Params.cover.image }}
+        {{ $cover = .RelPermalink }}
+      {{ end }}
+
+      <article class="stream-card">
+        <a href="{{ .RelPermalink }}" class="stream-card-link">
+          {{ with $cover }}
+            <div class="stream-cover">
+              <img src="{{ . }}" alt="{{ $.Title }}">
+            </div>
+          {{ end }}
+
+          <div class="stream-body">
+            {{ with index .Params.categories 0 }}
+              <p class="stream-category">{{ . }}</p>
+            {{ end }}
+            <h3 class="stream-title">{{ .Title }}</h3>
+            {{ $excerpt := .Params.summary | default (.Plain | strings.Truncate 160) }}
+            <p class="stream-summary">{{ $excerpt }}</p>
+          </div>
+        </a>
+      </article>
+    {{ end }}
+  </div>
+</section>
+
+{{ end }}

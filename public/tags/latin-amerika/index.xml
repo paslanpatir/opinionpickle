@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Latin Amerika on  </title>
+    <link>http://localhost:1313/tags/latin-amerika/</link>
+    <description>Recent content in Latin Amerika on  </description>
+    <generator>Hugo</generator>
+    <language>tr-TR</language>
+    <lastBuildDate>Wed, 28 Dec 2022 01:42:04 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/latin-amerika/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Akışına bırakmak</title>
+      <link>http://localhost:1313/sanrilar/yosun/</link>
+      <pubDate>Wed, 28 Dec 2022 01:42:04 +0000</pubDate>
+      <guid>http://localhost:1313/sanrilar/yosun/</guid>
+      <description>Tatlı bir endişe bu. Yolculuğa devam etmekle hayallerini gerçekleştirmek arasında bir gel-git bu. Fakat yine de, ne olursa olsun, balinalara gideceğim. Sonrası ise.. sonra..</description>
+    </item>
+  </channel>
+</rss>
