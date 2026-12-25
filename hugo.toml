@@ -6,6 +6,7 @@ enableRobotsTXT = true
 enableEmoji = true
 canonifyURLs = false
 theme = "PaperMod"
+timeZone = "Europe/Istanbul"
 
 [params.label]
 icon = "/logo.png"
@@ -47,6 +48,10 @@ text = ""
   disableSpecial1stPost = true
   mainSections = ["asklar-ve-dertler", "ayrilikli-gunler","betimlemeler", "sanrilar","dostlarla-bes-cayi"]
 
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+    
 [[menu.main]]
   identifier = "home"
   name = "Ana Sayfa"
