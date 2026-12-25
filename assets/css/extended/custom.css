@@ -153,3 +153,60 @@ article.post .entry-cover img {
     grid-template-columns: 1fr;
   }
 }
+
+.chat-widget {
+  position: fixed;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 100;
+}
+
+.chat-widget-toggle {
+  display: block;
+  cursor: pointer;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--theme);
+  font-weight: 600;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.chat-widget-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.chat-widget-toggle:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 3px;
+}
+
+.chat-widget-panel {
+  position: absolute;
+  bottom: calc(100% + 0.75rem);
+  left: 0;
+  width: min(400px, calc(100vw - 2rem));
+  height: min(640px, calc(100vh - 6rem));
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--theme);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.chat-widget-panel iframe {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  border: 0;
+}
+
+.chat-widget-panel a {
+  padding: 0.5rem;
+  color: var(--primary);
+  text-align: center;
+  font-size: 0.85rem;
+}

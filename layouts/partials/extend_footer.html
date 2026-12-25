@@ -1,0 +1,22 @@
+<details class="chat-widget" id="chat-widget">
+  <summary class="chat-widget-toggle">Blog ile sohbet</summary>
+  <div class="chat-widget-panel">
+    <iframe
+      id="chat-widget-frame"
+      title="Opinion Pickle blog sohbeti"
+      data-src="https://opinionpicklechatbot.streamlit.app/?embed=true"
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <a href="https://opinionpicklechatbot.streamlit.app/" target="_blank" rel="noopener noreferrer">
+      Sohbeti yeni sekmede aç
+    </a>
+  </div>
+</details>
+<script>
+  document.getElementById("chat-widget").addEventListener("toggle", function () {
+    const frame = document.getElementById("chat-widget-frame");
+    if (this.open && !frame.hasAttribute("src")) {
+      frame.src = frame.dataset.src;
+    }
+  });
+</script>
